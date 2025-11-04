@@ -1,0 +1,5 @@
+#!/bin/python
+
+import main
+main.ensure_deps()
+main.enable_aod()
